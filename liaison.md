@@ -20,6 +20,7 @@ repo/
 |-----------|------|----------|-----------------|------------------|
 | Bubble Sort | sorting.py | `bubble_sort()` | O(n²) | O(1) |
 | Selection Sort | sorting.py | `selection_sort()` | O(n²) | O(1) |
+| Bucket Sort | sorting.py | `bucket_sort()` | O(n + k) average, O(n²) worst | O(n + k) |
 
 ## Coding Standards
 
