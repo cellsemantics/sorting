@@ -20,6 +20,7 @@ repo/
 |-----------|------|----------|-----------------|------------------|
 | Bubble Sort | sorting.py | `bubble_sort()` | O(n²) | O(1) |
 | Selection Sort | sorting.py | `selection_sort()` | O(n²) | O(1) |
+| Radix Sort | sorting.py | `radix_sort()` | O(d * (n + k)) | O(n + k) |
 
 ## Coding Standards
 
